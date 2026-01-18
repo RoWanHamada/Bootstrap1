@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.person{
+    transition: 1s;
+}
+.person:hover{
+    transform: scale(0.95 ,0.95);
+}
+.socail-icons .card{
+    transition: 1s;
+
+}
+.socail-icons img{
+    cursor: pointer;
+}
+.socail-icons .card:hover{
+    transform: scale(0.95 ,0.95);
+}
+ul li{
+    list-style: none;
+}
+.cardoverlay{
+    position: relative;
+}
+.cardoverlayy::after{
+    position: absolute;
+    content: "";
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+    height: 0;
+    background-color: rgba(95, 158, 160, 0.3);
+    z-index: 5;
+}
+.cardoverlayy:hover::after{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(95, 158, 160, 0.3);
+    transition: 0.5s;
+}
+.why{
+    overflow: hidden;
+}
+.immmg{
+    transition: 1s;
+}
+.why:hover .immmg{
+ transform: scale(1.1,1.1);
+}
+.copyr{
+    margin-top: 185px;
+}
